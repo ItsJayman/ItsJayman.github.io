@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Networking Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 12px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #334155;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        a {
+            color: #38bdf8;
+        }
+
+        footer {
+            background: #1e293b;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 0 10px 0 0;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>IT Networking Portfolio</h2>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#lab">Home Lab</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>IT Networking & Python Projects</h1>
+
+    <p>
+        Aspiring Network Technician and Network Administrator
+        building practical networking skills through Cisco
+        hardware, Python automation, and hands-on lab projects.
+    </p>
+
+    <a class="button"
+       href="#projects">View My Projects</a>
+
+    <a class="button"
+       href="https://github.com/itsjayman">
+       My GitHub
+    </a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am an aspiring IT networking professional working
+        toward a career in network administration.
+
+        I am developing practical skills in networking,
+        Cisco switching, Python programming, network
+        troubleshooting, and automation.
+
+        My goal is to build real-world experience through
+        hands-on projects and continuous learning.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Networking</h3>
+            <span class="tag">IPv4</span>
+            <span class="tag">Subnetting</span>
+            <span class="tag">TCP/IP</span>
+            <span class="tag">DNS</span>
+            <span class="tag">DHCP</span>
+            <span class="tag">VLANs</span>
+        </div>
+
+        <div class="card">
+            <h3>Cisco</h3>
+            <span class="tag">Cisco IOS</span>
+            <span class="tag">Catalyst 2960</span>
+            <span class="tag">SSH</span>
+            <span class="tag">Switching</span>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <span class="tag">Python</span>
+            <span class="tag">Netmiko</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Networking Projects</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Cisco Configuration Backup Tool</h3>
+
+            <p>
+                Python automation project designed to
+                connect to Cisco switches through SSH
+                and back up running and startup configurations.
+            </p>
+
+            <p><strong>Status:</strong> In Progress</p>
+
+            <a href="https://github.com/itsjayman">
+                View GitHub Projects
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>IP Subnet Calculator</h3>
+
+            <p>
+                Python tool for calculating subnet masks,
+                network addresses, broadcast addresses,
+                and usable host ranges.
+            </p>
+
+            <p><strong>Status:</strong> Planned</p>
+        </div>
+
+        <div class="card">
+            <h3>Network Monitoring Dashboard</h3>
+
+            <p>
+                Planned Python dashboard for monitoring
+                network device availability, latency,
+                and uptime.
+            </p>
+
+            <p><strong>Status:</strong> Planned</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="lab">
+    <h2>My Networking Home Lab</h2>
+
+    <div class="card">
+        <h3>Physical Cisco Lab</h3>
+
+        <p>
+            Building and experimenting with a physical
+            Cisco networking lab using:
+        </p>
+
+        <ul>
+            <li>2x Cisco Catalyst WS-C2960-24TC-L switches</li>
+            <li>Windows 11 workstation</li>
+            <li>Ethernet and console connections</li>
+            <li>Python network automation tools</li>
+        </ul>
+
+        <p>
+            Lab exercises include switch configuration,
+            VLANs, SSH management, connectivity testing,
+            and configuration backups.
+        </p>
+    </div>
+</section>
+
+<section id="learning">
+    <h2>Certifications & Learning</h2>
+
+    <div class="card">
+        <h3>CompTIA Network+</h3>
+        <p>Studying networking fundamentals and preparing
+           for the Network+ certification exam.</p>
+
+        <p><strong>Status:</strong> In Progress</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>
+        Interested in networking opportunities,
+        IT support, and network administration.
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/itsjayman">
+            github.com/YOUR-USERNAME
+        </a>
+    </p>
+
+    <p>
+        Email: jonathanvargas2170@gmail.com
+    </p>
+</section>
+
+<footer>
+    <p>IT Networking Portfolio | Built with HTML and CSS</p>
+</footer>
+
+</body>
+</html>
